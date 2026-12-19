@@ -1,0 +1,38 @@
+name: Sync Contribution City
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/contribution-city.svg"
+      - "assets/profile-signal.svg"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-contributions:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Contribution City & Profile Signal SVGs
+        run: python scripts/sync_contributions.py --user vinaypinagadi
+
+      - name: Commit and push updated telemetry SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-city.svg assets/profile-signal.svg
+          git diff --cached --quiet || (git commit -m "chore: sync contribution city with live GitHub contributions" && git push)

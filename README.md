@@ -71,7 +71,7 @@ B.Tech Computer Science student (**2025–2029**) at **Godavari Global Universit
 
 <a href="assets/project-map.svg"><img src="assets/project-map.svg" alt="Project Map" width="100%"/></a>
 
-<img src="assets/contribution-city.svg" alt="Contribution City" width="100%"/>
+<a href="https://github.com/vinaypinagadi?tab=overview"><img src="assets/contribution-city.svg" alt="Contribution City" width="100%"/></a>
 
 <a href="https://vinaypinagadi.vercel.app/"><img src="assets/footer.svg" alt="Thanks for stopping by — Oggy Particle Dance Footer" width="100%"/></a>
 
