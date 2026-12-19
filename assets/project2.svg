@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="154" viewBox="0 0 440 154">
+<defs>
+  <linearGradient id="cg2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#070b11"/>
+    <stop offset="100%" stop-color="#0c121b"/>
+  </linearGradient>
+  <linearGradient id="sh2" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.75"/>
+    <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cc2"><rect x="1" y="1" width="438" height="152" rx="12"/></clipPath>
+  <style>
+    .cardLink { cursor: pointer; }
+    .cardBorder { transition: stroke 0.25s ease, stroke-opacity 0.25s ease; }
+    .accentBar { transition: width 0.28s ease; }
+    .arrow { opacity: 0.45; transition: opacity 0.25s ease, transform 0.25s ease; }
+    .cardLink:hover .cardBorder { stroke: #a78bfa; stroke-opacity: 0.72; }
+    .cardLink:hover .accentBar { width: 112px; }
+    .cardLink:hover .arrow { opacity: 1; transform: translate(2px, -2px); }
+    .dotL { animation: dl2 2.6s 2.00s ease-in-out infinite; }
+    @keyframes dl2 { 0%,100% { opacity: 0.9; } 50% { opacity: 0.3; } }
+    .cur2 { animation: cur2 1.2s steps(1) infinite; }
+    @keyframes cur2 { 50% { opacity: 0; } }
+  </style>
+</defs>
+<a class="cardLink" href="https://github.com/vinaypinagadi/ReelCrafter" target="_blank" rel="noopener noreferrer">
+  <title>ReelCrafter: AI-powered Instagram content assistant generating short-form scripts, hooks, captions &amp; visual concepts.</title>
+  <g clip-path="url(#cc2)">
+    <rect x="1" y="1" width="438" height="152" rx="12" fill="url(#cg2)"/>
+    <!-- Ambient top-edge shimmer sweeping across cards sequentially -->
+    <rect x="-140" y="1" width="140" height="1.5" fill="url(#sh2)">
+      <animate attributeName="x" values="-140;460;460" keyTimes="0;0.35;1" dur="8s" begin="2.00s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="1" y1="30" x2="439" y2="30" stroke="#161e29" stroke-width="1"/>
+  </g>
+  <rect class="cardBorder" x="1" y="1" width="438" height="152" rx="12" fill="none" stroke="#1c2430" stroke-width="1"/>
+  <rect class="accentBar" x="18" y="1" width="44" height="2" rx="1" fill="#a78bfa" opacity="0.9"/>
+
+  <!-- Top header bar -->
+  <circle class="dotL" cx="17" cy="15.5" r="2.6" fill="#a78bfa"/>
+  <text x="27" y="19" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#7d8590">ReelCrafter</text>
+  <text class="arrow" x="422" y="19" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#a78bfa">↗</text>
+
+  <!-- Title & description -->
+  <text x="18" y="55" font-family="'SFMono-Regular', Consolas, monospace" font-size="15.5" font-weight="700" fill="#f0f6fc">ReelCrafter<tspan class="cur2" fill="#a78bfa"> _</tspan></text>
+  <text x="18" y="77" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">AI-powered Instagram content assistant generating</text>
+  <text x="18" y="93" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">short-form scripts, hooks, captions &amp; visual concepts.</text>
+
+  
+  <g transform="translate(386, 84)">
+    <circle r="27" fill="none" stroke="#a78bfa" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="16s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="22" fill="none" stroke="#18202c" stroke-width="3.2"/>
+    <circle r="22" fill="none" stroke="#a78bfa" stroke-width="3.2" stroke-dasharray="44 94" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <text y="4" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#e2e8f0">AI</text>
+  </g>
+
+  <!-- Pill with inline icon -->
+  <g transform="translate(18, 113)">
+    <rect width="96.2" height="22" rx="6" fill="#0d141e" stroke="#1e2733" stroke-width="1"/>
+    <g transform="translate(8, 4.5) scale(0.54)" fill="#a78bfa"><path d="M12 2l2.1 6.2L20 10l-5.9 1.8L12 18l-2.1-6.2L4 10l5.9-1.8L12 2zm7 13l.9 2.6L22 18.5l-2.1.9L19 22l-.9-2.6L16 18.5l2.1-.9L19 15z"/></g>
+    <text x="24" y="14.5" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" fill="#cbd5e1">AI · Prompt</text>
+  </g>
+  <text x="422" y="128" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" fill="#6e7681">vinaypinagadi/ReelCrafter</text>
+</a>
+</svg>

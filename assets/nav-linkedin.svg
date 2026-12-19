@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="50" viewBox="0 0 290 50">
+<defs>
+  <linearGradient id="nbg2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#070b11"/>
+    <stop offset="100%" stop-color="#0c121b"/>
+  </linearGradient>
+  <linearGradient id="nsh2" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.8"/>
+    <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="ncl2"><rect x="1" y="1" width="288" height="48" rx="9"/></clipPath>
+  <style>
+    .tile { cursor: pointer; }
+    .tborder { transition: stroke 0.22s ease, stroke-opacity 0.22s ease; }
+    .twell { transition: stroke 0.22s ease, fill 0.22s ease; }
+    .tarrow { opacity: 0.4; transition: opacity 0.22s ease, transform 0.22s ease; }
+    .tile:hover .tborder { stroke: #58A6FF; stroke-opacity: 0.78; }
+    .tile:hover .twell { fill: #121c2a; stroke: #58A6FF; stroke-opacity: 0.55; }
+    .tile:hover .tarrow { opacity: 1; transform: translate(2px, -2px); }
+    .ndot { animation: np2 2.6s 1.20s ease-in-out infinite; }
+    @keyframes np2 { 0%,100% { opacity: 0.9; } 50% { opacity: 0.25; } }
+  </style>
+</defs>
+<a class="tile" href="https://linkedin.com/in/vinaypinagadi" target="_blank" rel="noopener noreferrer">
+  <title>LinkedIn — in/vinaypinagadi</title>
+  <g clip-path="url(#ncl2)">
+    <rect x="1" y="1" width="288" height="48" rx="9" fill="url(#nbg2)"/>
+    <rect x="-110" y="1" width="110" height="1.4" fill="url(#nsh2)">
+      <animate attributeName="x" values="-110;310;310" keyTimes="0;0.34;1" dur="9s" begin="1.20s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect class="tborder" x="1" y="1" width="288" height="48" rx="9" fill="none" stroke="#1c2430" stroke-width="1"/>
+  <rect class="twell" x="10" y="10" width="30" height="30" rx="7" fill="#0d141e" stroke="#1e2733" stroke-width="1"/>
+  <g transform="translate(17, 17) scale(0.6667)" fill="#58A6FF"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></g>
+  <text x="50" y="22" font-family="'Segoe UI', Ubuntu, Arial, sans-serif" font-size="12" font-weight="700" fill="#f0f6fc">LinkedIn</text>
+  <text x="50" y="37" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" fill="#8b949e">in/vinaypinagadi</text>
+  <circle class="ndot" cx="262" cy="25" r="2.2" fill="#58A6FF"/>
+  <text class="tarrow" x="278" y="29" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#58A6FF">↗</text>
+</a>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="154" viewBox="0 0 440 154">
+<defs>
+  <linearGradient id="cg1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#070b11"/>
+    <stop offset="100%" stop-color="#0c121b"/>
+  </linearGradient>
+  <linearGradient id="sh1" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#e34f26" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#e34f26" stop-opacity="0.75"/>
+    <stop offset="100%" stop-color="#e34f26" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cc1"><rect x="1" y="1" width="438" height="152" rx="12"/></clipPath>
+  <style>
+    .cardLink { cursor: pointer; }
+    .cardBorder { transition: stroke 0.25s ease, stroke-opacity 0.25s ease; }
+    .accentBar { transition: width 0.28s ease; }
+    .arrow { opacity: 0.45; transition: opacity 0.25s ease, transform 0.25s ease; }
+    .cardLink:hover .cardBorder { stroke: #e34f26; stroke-opacity: 0.72; }
+    .cardLink:hover .accentBar { width: 112px; }
+    .cardLink:hover .arrow { opacity: 1; transform: translate(2px, -2px); }
+    .dotL { animation: dl1 2.6s 0.00s ease-in-out infinite; }
+    @keyframes dl1 { 0%,100% { opacity: 0.9; } 50% { opacity: 0.3; } }
+    .cur1 { animation: cur1 1.2s steps(1) infinite; }
+    @keyframes cur1 { 50% { opacity: 0; } }
+  </style>
+</defs>
+<a class="cardLink" href="https://github.com/vinaypinagadi/AES-256-encryption" target="_blank" rel="noopener noreferrer">
+  <title>AES-256-encryption: Browser-native AES-256 cipher &amp; key strength suite powered by CryptoJS with 3D geometric canvas &amp; ARIA.</title>
+  <g clip-path="url(#cc1)">
+    <rect x="1" y="1" width="438" height="152" rx="12" fill="url(#cg1)"/>
+    <!-- Ambient top-edge shimmer sweeping across cards sequentially -->
+    <rect x="-140" y="1" width="140" height="1.5" fill="url(#sh1)">
+      <animate attributeName="x" values="-140;460;460" keyTimes="0;0.35;1" dur="8s" begin="0.00s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="1" y1="30" x2="439" y2="30" stroke="#161e29" stroke-width="1"/>
+  </g>
+  <rect class="cardBorder" x="1" y="1" width="438" height="152" rx="12" fill="none" stroke="#1c2430" stroke-width="1"/>
+  <rect class="accentBar" x="18" y="1" width="44" height="2" rx="1" fill="#e34f26" opacity="0.9"/>
+
+  <!-- Top header bar -->
+  <circle class="dotL" cx="17" cy="15.5" r="2.6" fill="#e34f26"/>
+  <text x="27" y="19" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#7d8590">AES-256-encryption</text>
+  <text class="arrow" x="422" y="19" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#e34f26">↗</text>
+
+  <!-- Title & description -->
+  <text x="18" y="55" font-family="'SFMono-Regular', Consolas, monospace" font-size="15.5" font-weight="700" fill="#f0f6fc">AES-256-encryption<tspan class="cur1" fill="#e34f26"> _</tspan></text>
+  <text x="18" y="77" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">Browser-native AES-256 cipher &amp; key strength suite</text>
+  <text x="18" y="93" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8b949e">powered by CryptoJS with 3D geometric canvas &amp; ARIA.</text>
+
+  
+  <g transform="translate(386, 84)">
+    <circle r="27" fill="none" stroke="#e34f26" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="22" fill="none" stroke="#18202c" stroke-width="3.8"/>
+    
+    <circle r="22" fill="none" stroke="#e34f26" stroke-width="3.8" stroke-linecap="round"
+      stroke-dasharray="138.23 138.23" transform="rotate(-90)">
+      <animate attributeName="stroke-dashoffset" values="138.23;0;0" keyTimes="0;0.24;1" dur="8s" begin="0.0s" repeatCount="indefinite"/>
+    </circle>
+    <text y="4" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" fill="#f0f6fc">100%</text>
+  </g>
+
+  <!-- Pill with inline icon -->
+  <g transform="translate(18, 113)">
+    <rect width="108.6" height="22" rx="6" fill="#0d141e" stroke="#1e2733" stroke-width="1"/>
+    <g transform="translate(8, 4.5) scale(0.54)" fill="#e34f26"><path d="M12 2a5 5 0 00-5 5v3H5a2 2 0 00-2 2v8a2 2 0 002 2h14a2 2 0 002-2v-8a2 2 0 00-2-2h-2V7a5 5 0 00-5-5zm-3 5a3 3 0 116 0v3H9V7zm3 7a2 2 0 011 3.73V19h-2v-1.27A2 2 0 0112 14z"/></g>
+    <text x="24" y="14.5" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" fill="#cbd5e1">HTML · Crypto</text>
+  </g>
+  <text x="422" y="128" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" fill="#6e7681">aes-256-encryption-omot.vercel.app</text>
+</a>
+</svg>
